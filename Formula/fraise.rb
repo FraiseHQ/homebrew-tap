@@ -5,13 +5,13 @@
 class Fraise < Formula
   desc "In-memory temporal graph database for AI agents memory"
   homepage "https://github.com/FraiseHQ/fraise"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.2/fraise_0.4.2_darwin_amd64.tar.gz"
-      sha256 "31665da987ba8a6ffaeb2c10aab162d1ac7e3185436a56fba5648288606b7db2"
+      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.3/fraise_0.4.3_darwin_amd64.tar.gz"
+      sha256 "bb37d3fa9549f8f1c3bd4416535d3e332911d0a2043594ae70050b0d2cbf93d2"
 
       define_method(:install) do
         bin.install "fraise"
@@ -19,8 +19,8 @@ class Fraise < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.2/fraise_0.4.2_darwin_arm64.tar.gz"
-      sha256 "64431c826ec73b2d0a4903ad1682828dba52f96e67a1a7356132a071376761dc"
+      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.3/fraise_0.4.3_darwin_arm64.tar.gz"
+      sha256 "2eb5ebbaa1c36cb5183f51d0fb507a886b8d3b9890639cda3421c32ae85512b5"
 
       define_method(:install) do
         bin.install "fraise"
@@ -31,16 +31,16 @@ class Fraise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.2/fraise_0.4.2_linux_amd64.tar.gz"
-      sha256 "1d0a40e0a172261abb3115fe41bd1614fd4cf3e88e0891aa364c0bad37c36d96"
+      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.3/fraise_0.4.3_linux_amd64.tar.gz"
+      sha256 "98eb782163d40219d8d57f7b944436939f84e8d58550f28fd745d1c4f5045bc1"
       define_method(:install) do
         bin.install "fraise"
         (etc/"fraise").install "fraise.config.toml"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.2/fraise_0.4.2_linux_arm64.tar.gz"
-      sha256 "650717aa677dcadcad1b4f1aff3b8863554cc757716422ed0cdabed7f337b43a"
+      url "https://github.com/FraiseHQ/fraise/releases/download/v0.4.3/fraise_0.4.3_linux_arm64.tar.gz"
+      sha256 "81b19d4fcb6b76dbcbdb5957c125d6588605d981fb5cff373d5dd49fa39360ab"
       define_method(:install) do
         bin.install "fraise"
         (etc/"fraise").install "fraise.config.toml"
